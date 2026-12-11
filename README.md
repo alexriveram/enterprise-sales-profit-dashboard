@@ -1,5 +1,9 @@
 # Enterprise Sales & Profit Dashboard
 
+**[View Dashboard Preview](Dashboard-Preview.pdf)** · [Read the Full Report](Final-Business-Analytics-Report.pdf) · [Tableau Workbook](Enterprise-Sales-Profit-Dashboard.twbx)
+
+The preview shows both dashboard pages. Open the workbook in Tableau to use the filters and what-if controls.
+
 **Ranked #1 out of 405 students** in a university business analytics competition.
 
 An interactive Tableau project by Alexander Rivera-Melgar that analyzes 9,994 retail transaction records to help leadership decide which products to promote, where to investigate profitability, and how to plan inventory around seasonal demand.
